@@ -1,0 +1,5 @@
+*.md text eol=lf
+labview/** -text
+maps/** -text
+*.vi binary
+*.zip binary

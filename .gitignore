@@ -1,0 +1,15 @@
+# Machine-specific LabVIEW state
+*.aliases
+*.lvlps
+*.lvuser
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local secrets / OS metadata
+.env
+.env.*
+Thumbs.db
+.DS_Store
